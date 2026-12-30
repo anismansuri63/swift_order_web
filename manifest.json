@@ -1,6 +1,6 @@
 {
-    "name": "bulk_bites",
-    "short_name": "bulk_bites",
+    "name": "swift_order",
+    "short_name": "swift_order",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
